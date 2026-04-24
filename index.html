@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>웹스토리지 실습</title>
+</head>
+<body>
+
+  <h1>웹스토리지 실습</h1>
+
+  <button onclick="saveLocal()">localStorage 저장</button>
+  <button onclick="saveSession()">sessionStorage 저장</button>
+
+  <p id="message"></p>
+
+  <script>
+    const message = document.getElementById("message");
+
+    // localStorage 저장
+    function saveLocal() {
+      localStorage.setItem("name", "박민지");
+      localStorage.setItem("part", "Frontend");
+      message.textContent = "localStorage 저장 완료!";
+    }
+
+    // sessionStorage 저장
+    function saveSession() {
+      sessionStorage.setItem("name", "박민지");
+      sessionStorage.setItem("part", "Frontend");
+      message.textContent = "sessionStorage 저장 완료!";
+    }
+  </script>
+
+</body>
+</html>
